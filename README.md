@@ -1,1 +1,0 @@
-# macaw-shopping-admin
